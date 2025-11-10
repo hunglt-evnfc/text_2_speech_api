@@ -1,0 +1,16 @@
+{
+  "name": "tts-nodejs",
+  "version": "1.0.0",
+  "description": "Simple Node.js Text-to-Speech using google-tts-api",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test-speech": "node index.js \"Xin chào thế giới\""
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "google-tts-api": "^2.0.2",
+    "node-fetch": "^2.7.0"
+  }
+}
